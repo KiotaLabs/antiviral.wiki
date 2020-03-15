@@ -1,1 +1,2 @@
 - [ ] Consider serverless backend architecture using AWS Lambda 
+- [ ] Consider making separate repositories for apps and backend
